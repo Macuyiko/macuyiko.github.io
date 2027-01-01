@@ -2,7 +2,7 @@ Title: Books I've Read in 2025
 Author: Seppe "Macuyiko" vanden Broucke
 Date: 2026-01-07 12:00
 
-Last year: [2025](/post/2024/books-ive-read-in-2024.html), and doing this again this year.
+Last year: [2024](/post/2024/books-ive-read-in-2024.html), and doing this again this year.
 
 Not so many books as the year before, sadly, but overall still a good haul of books I read this year:
 
