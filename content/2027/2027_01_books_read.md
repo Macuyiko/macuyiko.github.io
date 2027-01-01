@@ -1,6 +1,6 @@
 Title: Books I've Read in 2026
 Author: Seppe "Macuyiko" vanden Broucke
-Date: 2026-01-07 12:00
+Date: 2027-01-01 15:40
 
 Last year: [2025](/post/2026/books-ive-read-in-2025.html).
 
